@@ -1,0 +1,21 @@
+app:
+  name: passive-osint-lead-radar
+  default_mode: demo
+  request_timeout_seconds: 20
+  max_targets_per_run: 50
+
+rate_limits:
+  crtsh_delay_seconds: 2
+  dns_delay_seconds: 0.2
+  shodan_delay_seconds: 1
+  censys_delay_seconds: 1
+  virustotal_delay_seconds: 15
+
+scoring:
+  cap_score: 100
+
+reporting:
+  sender_name: "Marko"
+  sender_company: "Your IT Company"
+  sender_email: "marko@example.com"
+  include_outreach_email: true
